@@ -1,0 +1,27 @@
+[project]
+name = "ds-toolkit-demo"
+version = "0.1.0"
+description = "marimo製の基礎データサイエンス・デモアプリ（EDA / 前処理 / 可視化 / 簡易モデリング）"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "marimo>=0.10",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.8",
+    "joblib>=1.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

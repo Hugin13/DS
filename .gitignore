@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# marimo
+__marimo__/
+.marimo/
+
+# 出力物（フォルダだけ残す）
+output/*
+!output/.gitkeep
+
+# 機密データの誤コミット防止: data/ には同梱サンプル以外を置かない
+data/*
+!data/sample_dataset.csv
+*.xlsx
+*.xls
+*.parquet
+.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
